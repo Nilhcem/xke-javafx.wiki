@@ -53,7 +53,9 @@
 - Créer un FXML simple (Label + Bouton back) `card_detail.fxml` et son controlleur (`ui.detail.CardDetailController`) [efefbfa](https://github.com/Nilhcem/xke-javafx/commit/efefbfaa223207274a48bf16ddea2cecee5ed338)
 - Implémenter le click sur le list item et le bouton retour [51cf69d](https://github.com/Nilhcem/xke-javafx/commit/51cf69ddf054ae3f1a50f5bab1ecc5cb96a64b7e)
 
+## Passage de données entre controlleurs
 
-
-
+- Se servir du Context pour passer les données [eb6d919](https://github.com/Nilhcem/xke-javafx/commit/eb6d91960463b70cf746363422ca0fcadabe028a)
+- Modifier le `card_detail.fxml` pour y ajouter une Webview pour y afficher les détails de la carte [d5def9d](https://github.com/Nilhcem/xke-javafx/commit/d5def9d3cc6834f1d998608a6cabda50409eb41b)
+- Ajout de CSS pour améliorer le design de la Webview []()
 
