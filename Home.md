@@ -8,7 +8,7 @@
 
 - Présentation des différents fichiers
 - Lancement du Hello World
-- Changer le texte du Hello World avec le nom d'une carte pour montrer que le mapping JSON fonctionne
+- Changer le texte du Hello World avec le nom d'une carte pour vérifier que le mapping JSON fonctionne
 
 ## Création d'une première fenêtre JavaFX
 
