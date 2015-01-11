@@ -65,7 +65,8 @@
 
 ## Appel réseau
 
-- __TODO__
+- Commencer par un écran de loading et un sleep (commencer par `loading.fxml` puis `openLoadingWindow()` et la suite) [52146df](https://github.com/Nilhcem/xke-javafx/commit/52146df4e0b4d39294a6b1b95473cbf3794beb3c)
+- Intégrer Retrofit []()
 
 ## Conclusion
 
