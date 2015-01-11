@@ -29,6 +29,6 @@
 
 ## Premier controlleur
 
-- Expliquer le rôle du controlleur JavaFX (lié au fxml, bindings automatiques...)
-- Créer un objet `ui.list.CardsListController` implémentant `Initializable` (expliquer pourquoi)
+- Expliquer le rôle du controlleur JavaFX _(il est lié à un fxml, et fait les bindings automatiquement)_
+- Créer un objet `ui.list.CardsListController` implémentant `Initializable` _(expliquer pourquoi)_
 - Modifier le fxml pour ajouter la ref. de notre controller, et un id à la listview, puis binder la liste avec les cartes, en expliquant [8bb6499](https://github.com/Nilhcem/xke-javafx/commit/8bb64994b2f43b6004bfaef515b0e31d0055265a)
