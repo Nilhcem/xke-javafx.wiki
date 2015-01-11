@@ -46,4 +46,14 @@
 
 - Expliquer le CSS avec JavaFX
 - Ajouter le CSS au `cards_list_item.fxml` [0f6b897](https://github.com/Nilhcem/xke-javafx/commit/0f6b8976e8afebb35db8594264204bcd96203788)
-- _Si le CSS ne semble pas être pris en compte, recharger le projet_
+- _Si le CSS ne semble pas être pris en compte, rebuilder le projet_
+
+## Second écran et gestion du ListItem click
+
+- Créer un FXML simple (Label + Bouton back) `card_detail.fxml` et son controlleur (`ui.detail.CardDetailController`) [efefbfa](https://github.com/Nilhcem/xke-javafx/commit/efefbfaa223207274a48bf16ddea2cecee5ed338)
+- Implémenter le click sur le list item et le bouton retour [51cf69d](https://github.com/Nilhcem/xke-javafx/commit/51cf69ddf054ae3f1a50f5bab1ecc5cb96a64b7e)
+
+
+
+
+
