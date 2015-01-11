@@ -39,8 +39,11 @@
 
 - Créer un objet `ui.list.CardsListItem` qui hérite de `ListCell<Card>` [9b6bf56](https://github.com/Nilhcem/xke-javafx/commit/9b6bf56e2f527463898317ad280b8aded417ef29)
 - _On veut maintenant utiliser du fxml plutôt que des vues à la main_
-- Créer le `cards_list_item.fxml`
-- Transformer notre CardsListItem en controller pour bénéficier du binding automatiquement
-- Ajouter du css
+- Créer le `cards_list_item.fxml` avec un simple Label
+- Transformer le `CardsListItem` en controller pour bénéficier du binding automatiquement [f63fb43](https://github.com/Nilhcem/xke-javafx/commit/f63fb432e0e9c44ecfe62be902c23f1d23aeac3f)
 
+## Ajout de CSS
 
+- Expliquer le CSS avec JavaFX
+- Ajouter le CSS au `cards_list_item.fxml` [0f6b897](https://github.com/Nilhcem/xke-javafx/commit/0f6b8976e8afebb35db8594264204bcd96203788)
+- _Si le CSS ne semble pas être pris en compte, recharger le projet_
