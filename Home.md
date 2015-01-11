@@ -17,8 +17,14 @@
 - Parler du cycle de vie
 - Expliquer la notion de stage
 - Lancer le projet (vérifier que ça fonctionne)
-- Créer un bouton manuellement [f906c81](https://github.com/Nilhcem/xke-javafx/commit/f906c81a8a35ba06abb4f7a545d82ba4e20aabd6)
+- Créer un bouton manuellement [6b36259](https://github.com/Nilhcem/xke-javafx/commit/6b362590fb52d31188d45a12ff41559651a6e84a)
+- Utiliser les setX... pour que l'appli s'adapte à la taille de l'écran [43bfb59](https://github.com/Nilhcem/xke-javafx/commit/43bfb5905598c126f4b34d306d1dff56505087c2)
 
 ## Ajout de FXML
 
-- Présenter FXML
+- Présenter ce que sont les FXMLs
+- Présenter JavaFXSceneBuilder et créer un fxml avec quelques composants aléatoires
+- Modifier le projet pour importer le FXML dans le code [29e2d48](https://github.com/Nilhcem/xke-javafx/commit/29e2d4884a1f8c8423cf18d2966ca75de6912565)
+- Effacer le fxml, en recréer un avec JavaFXSceneBuilder qui contient juste une `ListView`, sauvegarder et vérifier que ça fonctionne _(l'écran est vide mais c'est normal pour l'instant)_.
+
+## Premier controlleur
