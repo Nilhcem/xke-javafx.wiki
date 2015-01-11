@@ -9,3 +9,10 @@
 - Présentation des différents fichiers
 - Lancement du Hello World
 - Changer le texte du Hello World avec le nom d'une carte pour montrer que le mapping JSON fonctionne
+
+## Création d'une première fenêtre JavaFX
+
+- Hériter de `Application`, implémenter `start()` avec un `primaryStage.show();`, appeler `launch()`
+- Parler du cycle de vie
+- Expliquer la notion de stage
+- Lancer le projet (vérifier que ça fonctionne)
