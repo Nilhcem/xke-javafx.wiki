@@ -57,5 +57,5 @@
 
 - Se servir du Context pour passer les données [eb6d919](https://github.com/Nilhcem/xke-javafx/commit/eb6d91960463b70cf746363422ca0fcadabe028a)
 - Modifier le `card_detail.fxml` pour y ajouter une Webview pour y afficher les détails de la carte [d5def9d](https://github.com/Nilhcem/xke-javafx/commit/d5def9d3cc6834f1d998608a6cabda50409eb41b)
-- Ajout de CSS pour améliorer le design de la Webview []()
+- Ajout de CSS pour améliorer le design de la Webview [1dab925](https://github.com/Nilhcem/xke-javafx/commit/1dab92568744dd41d528006f89c9f7a6456fd7ef)
 
