@@ -41,6 +41,6 @@
 - _On veut maintenant utiliser du fxml plutôt que des vues à la main_
 - Créer le `cards_list_item.fxml`
 - Transformer notre CardsListItem en controller pour bénéficier du binding automatiquement
-
+- Ajouter du css
 
 
