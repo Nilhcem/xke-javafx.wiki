@@ -64,3 +64,13 @@
 - Créer une animation au click d'un List Item [5365021](https://github.com/Nilhcem/xke-javafx/commit/5365021609c6e763552076fdd0ecff243721ef81)
 
 ## Appel réseau
+
+- __TODO__
+
+## Conclusion
+
+- Gestion des événements
+- Effets (3D)
+- i18n
+- Packaging
+- Notre avis sur JavaFX
