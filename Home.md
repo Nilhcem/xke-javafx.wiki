@@ -34,3 +34,13 @@
 - Modifier le fxml pour ajouter la ref. de notre controller, et un id à la listview, puis binder la liste avec les cartes, en expliquant [8bb6499](https://github.com/Nilhcem/xke-javafx/commit/8bb64994b2f43b6004bfaef515b0e31d0055265a)
 - Remplacer les generics puis tester [4a50904](https://github.com/Nilhcem/xke-javafx/commit/4a5090402a5ee7325ee2379785e1e85119934400)
 - _Notre `ListView` contient des objets `Card`, mais ne sait pas comment les afficher_
+
+## Création d'un List Item
+
+- Créer un objet `ui.list.CardsListItem` qui hérite de `ListCell<Card>` [9b6bf56](https://github.com/Nilhcem/xke-javafx/commit/9b6bf56e2f527463898317ad280b8aded417ef29)
+- _On veut maintenant utiliser du fxml plutôt que des vues à la main_
+- Créer le `cards_list_item.fxml`
+- Transformer notre CardsListItem en controller pour bénéficier du binding automatiquement
+
+
+
