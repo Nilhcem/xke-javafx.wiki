@@ -15,7 +15,6 @@
 
 - Hériter de `Application`, implémenter `start()` avec un `primaryStage.show();`, appeler `launch()`
 - Parler du cycle de vie
-- Expliquer la notion de stage
 - Lancer le projet _(vérifier que ça fonctionne)_
 - Créer un bouton manuellement [6b36259](https://github.com/Nilhcem/xke-javafx/commit/6b362590fb52d31188d45a12ff41559651a6e84a)
 - Utiliser les setX... pour que l'appli s'adapte à la taille de l'écran [43bfb59](https://github.com/Nilhcem/xke-javafx/commit/43bfb5905598c126f4b34d306d1dff56505087c2)
