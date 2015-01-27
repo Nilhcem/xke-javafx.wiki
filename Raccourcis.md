@@ -1,0 +1,3 @@
+- Changement de langue : `pomme + shift + espace`
+- Vue projet : `pomme 1`
+- Vue debug : `pomme 4`
