@@ -34,7 +34,7 @@ Prendre 1h30 (total rapide seul : 80 minutes)
 
 ## Seul #2
 
-Prendre 1h00 (total seul ~50 minutes)
+Prendre 1h00 (total seul ~50 minutes) et skipper la partie réseau
 
 - Intro : [3 minutes]
 - Présentation de la structure du projet : [2 minutes]
